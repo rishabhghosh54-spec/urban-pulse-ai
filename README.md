@@ -1,6 +1,8 @@
-# 🌐 URBAN PULSE AI — Global Smart City Intelligence Platform
+# Urban Pulse AI — Urban Analytics Prototype
 
-> Production-grade real-time urban monitoring, prediction, and alerting system for governments, urban planners, and emergency response teams.
+> A Streamlit portfolio prototype for exploring environmental indicators, simulated crowd and traffic patterns, forecasting, and rule-based alerts.
+
+Crowd and traffic indicators are simulated proxies, not measured footfall or traffic. The composite index is a project-defined heuristic. This prototype has not been validated for government operations or emergency response.
 
 ---
 
@@ -63,7 +65,7 @@ Time-of-day + area-type based crowd simulation:
 ### Peak Hour Detection
 Analyzes 24h crowd data → identifies peak windows with reasons
 
-### Prediction Models (STRICT: 2 only)
+### Forecasting and stress scoring
 1. **Time-series**: Holt's Double Exponential Smoothing (24h/48h)
 2. **Stress scoring**: Rule-based weighted composite
 
@@ -74,7 +76,7 @@ Analyzes 24h crowd data → identifies peak windows with reasons
 
 ---
 
-## 🗺 Cities Monitored
+## 🗺 Locations included
 
 **Maharashtra (Deep):** Mumbai CST, Dadar, Andheri, Bandra, Thane, Kalyan, Dombivli, Pune, Nagpur, Nashik, Aurangabad, Navi Mumbai
 
